@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%276%27 fill=%27%23ffb347%27/%3E%3C/svg%3E">
+<title>Lantern Labyrinth — a maze game about fading light</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1026;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { width: min(1280px, 100vw); }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    background: #0d1026;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: pointer;
+  }
+  p.caption {
+    color: #aab4e0;
+    text-align: center;
+    font-size: 14px;
+    margin: 10px 0 4px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Labyrinth maze game"></canvas>
+  <p class="caption">Lantern Labyrinth — WASD / arrow keys or click a corridor to walk. Gather embers, unlock doors, dodge wisps, reach the teal EXIT portal before your light fades.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
